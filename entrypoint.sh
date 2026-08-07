@@ -19,9 +19,13 @@ fi
 
 # ── Step 2: Apply our custom overlay files ──
 
-echo "--> Applying Naendi custom overlay files..."
-cp -rT /app/overlay/ "$TARGET/"
-echo "--> Overlay applied."
+if [ -d /app/overlay ]; then
+    echo "--> Applying Naendi custom overlay files..."
+    cp -a /app/overlay/. "$TARGET/"
+    echo "--> Overlay applied."
+else
+    echo "--> No overlay directory found; skipping."
+fi
 
 # ── Step 3: Create SQLite database file (needed even if unused) ──
 

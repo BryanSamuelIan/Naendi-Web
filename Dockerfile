@@ -42,8 +42,11 @@ RUN { \
 # Install Composer
 COPY --from=composer:2.7 /usr/bin/composer /usr/bin/composer
 
-# Copy our custom overlay files into the image
-COPY naendi/ /app/overlay/
+# Copy the Laravel project into the image
+COPY naendi/ /var/www/html/
+
+# Install PHP dependencies for the Laravel app
+RUN cd /var/www/html && composer install --no-interaction --prefer-dist --no-progress
 
 # Copy entrypoint script
 COPY entrypoint.sh /entrypoint.sh
