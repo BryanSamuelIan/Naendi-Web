@@ -22,7 +22,7 @@ return [
         'title_accent'=> 'Find Your Perfect Place',
         'desc'        => 'From discovery to decision, Naendi brings all the tools you need into one beautifully designed app.',
         'cards'       => [
-            ['icon' => '🔍', 'title' => 'Explore',       'desc' => 'Discover restaurants, cafés, and food spots across Surabaya tailored to your preferences.'],
+            ['icon' => '🔍', 'title' => 'Explore',       'desc' => 'Discover restaurants, cafés, street food, bakery and drink spots across Surabaya tailored to your preferences.'],
             ['icon' => '⚖️', 'title' => 'Compare',       'desc' => 'Side-by-side comparisons to help you make informed and confident decisions.'],
             ['icon' => '✅', 'title' => 'Decide',         'desc' => 'Choose with confidence based on budget, atmosphere, location, ratings, and more.'],
             ['icon' => '📍', 'title' => 'Nearby',         'desc' => 'Find places close to you with GPS-powered location-based discovery.'],
@@ -37,7 +37,7 @@ return [
         'title_accent' => 'Surabaya?',
         'desc'         => 'Start finding places that truly fit you. Naendi is available on the App Store.',
         'btn'          => 'Available on the App Store',
-        'tagline'      => 'Free to download · No account required',
+        'tagline'      => 'Free to download',
     ],
 
     'footer' => [

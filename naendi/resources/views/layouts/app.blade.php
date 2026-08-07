@@ -42,15 +42,9 @@
 
             {{-- Logo --}}
             <a href="{{ route('home') }}" class="navbar-logo" aria-label="Naendi Home">
-                <img src="{{ asset('images/logo/logo-text-light.png') }}"
-                     alt="Naendi"
-                     class="logo-light"
-                     id="logo-light">
                 <img src="{{ asset('images/logo/logo-text-dark.png') }}"
                      alt="Naendi"
-                     class="logo-dark"
-                     id="logo-dark"
-                     style="display:none;">
+                     id="navbar-logo-img">
             </a>
 
             {{-- Desktop nav links --}}

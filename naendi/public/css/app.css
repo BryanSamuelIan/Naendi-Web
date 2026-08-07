@@ -18,8 +18,9 @@
     --lime:          #BEDF37;
     --lime-dark:     #a5c42a;
     --lime-light:    #ceee4a;
-    --green:         #05793C;
-    --dark-green:    #032C1C;
+    --green:         #05A34E;
+    --vibrant-green: #06C862;
+    --dark-green:    #022617;
     --off-white:     #F8F4F1;
     --near-black:    #0D110C;
 
@@ -27,15 +28,16 @@
     --bg:            #F8F4F1;
     --bg-alt:        #ffffff;
     --bg-card:       rgba(255, 255, 255, 0.88);
-    --bg-nav:        rgba(3, 44, 28, 0.97);
+    --bg-nav:        rgba(2, 38, 23, 0.97);
     --text:          #0D110C;
     --text-sec:      #3d4f3a;
     --text-muted:    #6e7f6a;
-    --border:        rgba(5, 121, 60, 0.15);
-    --card-shadow:   0 4px 32px rgba(3, 44, 28, 0.10);
-    --hero-start:    #032C1C;
-    --hero-mid:      #053d20;
-    --hero-end:      #05793C;
+    --border:        rgba(5, 163, 78, 0.18);
+    --card-shadow:   0 4px 32px rgba(2, 38, 23, 0.12);
+    --hero-start:    #021F13;
+    --hero-mid:      #045B2D;
+    --hero-end:      #05A34E;
+    --hero-pop:      #06C862;
 
     /* Typography */
     --font-display: 'Outfit', sans-serif;
@@ -56,16 +58,17 @@
 html.dark {
     --bg:          #0D110C;
     --bg-alt:      #111810;
-    --bg-card:     rgba(3, 44, 28, 0.65);
-    --bg-nav:      rgba(2, 18, 10, 0.98);
+    --bg-card:     rgba(2, 38, 23, 0.68);
+    --bg-nav:      rgba(1, 20, 12, 0.98);
     --text:        #F8F4F1;
     --text-sec:    #c6d5c2;
     --text-muted:  #8a9e85;
-    --border:      rgba(190, 223, 55, 0.14);
+    --border:      rgba(190, 223, 55, 0.16);
     --card-shadow: 0 4px 32px rgba(0, 0, 0, 0.45);
-    --hero-start:  #020d06;
-    --hero-mid:    #031a0e;
-    --hero-end:    #032C1C;
+    --hero-start:  #01140B;
+    --hero-mid:    #02381C;
+    --hero-end:    #047A3A;
+    --hero-pop:    #059B4A;
 }
 
 /* ──────────────────────────────────────────────────────────
@@ -249,7 +252,9 @@ button { cursor: pointer; border: none; background: none; }
 ────────────────────────────────────────────────────────── */
 .hero {
     min-height: 100vh;
-    background: linear-gradient(135deg, var(--hero-start) 0%, var(--hero-mid) 55%, var(--hero-end) 100%);
+    background: radial-gradient(circle at 85% 25%, rgba(6, 200, 98, 0.28) 0%, transparent 45%),
+                radial-gradient(circle at 15% 85%, rgba(190, 223, 55, 0.16) 0%, transparent 40%),
+                linear-gradient(135deg, var(--hero-start) 0%, var(--hero-mid) 45%, var(--hero-end) 80%, var(--hero-pop) 100%);
     position: relative;
     display: flex;
     align-items: center;
@@ -515,7 +520,9 @@ html.dark .feature-card:hover { box-shadow: 0 20px 52px rgba(0, 0, 0, 0.5); }
    CTA SECTION
 ────────────────────────────────────────────────────────── */
 .cta-section {
-    background: linear-gradient(135deg, #032C1C 0%, #05793C 100%);
+    background: radial-gradient(circle at 90% 20%, rgba(190, 223, 55, 0.2) 0%, transparent 45%),
+                radial-gradient(circle at 10% 80%, rgba(6, 200, 98, 0.28) 0%, transparent 40%),
+                linear-gradient(135deg, #021F13 0%, #045B2D 45%, #05A34E 80%, #06C862 100%);
     padding: 100px 28px;
     position: relative;
     overflow: hidden;
@@ -627,7 +634,8 @@ html.dark .feature-card:hover { box-shadow: 0 20px 52px rgba(0, 0, 0, 0.5); }
    PAGE HEADER (About / Privacy)
 ────────────────────────────────────────────────────────── */
 .page-header {
-    background: linear-gradient(135deg, #032C1C 0%, #05793C 100%);
+    background: radial-gradient(circle at 85% 20%, rgba(6, 200, 98, 0.25) 0%, transparent 45%),
+                linear-gradient(135deg, #021F13 0%, #045B2D 50%, #05A34E 82%, #06C862 100%);
     padding: calc(var(--nav-h) + 56px) 28px 72px;
     position: relative;
     overflow: hidden;

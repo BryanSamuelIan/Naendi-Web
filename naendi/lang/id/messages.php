@@ -22,11 +22,11 @@ return [
         'title_accent'=> 'Menemukan Tempat yang Tepat',
         'desc'        => 'Dari pencarian hingga keputusan, Naendi membawa semua alat yang Anda butuhkan dalam satu aplikasi yang indah.',
         'cards'       => [
-            ['icon' => '🔍', 'title' => 'Jelajahi',    'desc' => 'Temukan restoran, kafe, dan tempat makan di Surabaya yang sesuai preferensi Anda.'],
-            ['icon' => '⚖️', 'title' => 'Bandingkan',  'desc' => 'Perbandingan berdampingan untuk membantu Anda membuat keputusan yang tepat dan percaya diri.'],
+            ['icon' => '🔍', 'title' => 'Jelajahi',    'desc' => 'Temukan restoran, kafe, PKL, bakery dan tempat minum di Surabaya yang sesuai preferensi Anda.'],
+            ['icon' => '⚖️', 'title' => 'Bandingkan',  'desc' => 'Perbandingan berdampingan untuk membantu Anda membuat keputusan yang tepat dengan percaya diri.'],
             ['icon' => '✅', 'title' => 'Putuskan',     'desc' => 'Pilih dengan percaya diri berdasarkan harga, suasana, lokasi, rating, dan lainnya.'],
             ['icon' => '📍', 'title' => 'Terdekat',     'desc' => 'Temukan tempat di sekitar Anda dengan fitur pencarian berbasis GPS.'],
-            ['icon' => '⭐', 'title' => 'Personal',     'desc' => 'Rekomendasi yang disesuaikan dengan preferensi dan gaya unik Anda.'],
+            ['icon' => '⭐', 'title' => 'Personal',     'desc' => 'Rekomendasi yang disesuaikan dengan preferensi dan gaya Anda.'],
             ['icon' => '🤝', 'title' => 'Komunitas',    'desc' => 'Laporan pengguna menjaga informasi tempat tetap segar, akurat, dan terpercaya.'],
         ],
     ],
@@ -37,7 +37,7 @@ return [
         'title_accent' => 'Surabaya?',
         'desc'         => 'Mulai menemukan tempat yang benar-benar sesuai untuk Anda. Naendi tersedia di App Store.',
         'btn'          => 'Tersedia di App Store',
-        'tagline'      => 'Gratis diunduh · Tanpa akun diperlukan',
+        'tagline'      => 'Gratis diunduh',
     ],
 
     'footer' => [
