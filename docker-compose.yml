@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: naendi_app
+    restart: unless-stopped
+    volumes:
+      - ./naendi:/var/www/html
+    networks:
+      - naendi_network
+    environment:
+      - PHP_OPCACHE_ENABLE=1
+
+  nginx:
+    image: nginx:1.25-alpine
+    container_name: naendi_nginx
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    volumes:
+      - ./naendi:/var/www/html:ro
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - naendi_network
+    depends_on:
+      - app
+
+volumes:
+  naendi_app:
+    driver: local
+
+networks:
+  naendi_network:
+    driver: bridge
