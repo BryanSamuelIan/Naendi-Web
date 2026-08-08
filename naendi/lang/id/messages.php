@@ -11,7 +11,7 @@ return [
         'badge'        => 'Tersedia di iOS',
         'title_1'      => 'Temukan Tempat yang Tepat,',
         'title_accent' => 'Buat Keputusan yang Lebih Baik',
-        'subtitle'     => 'Naendi adalah aplikasi all-in-one untuk menemukan tempat di Surabaya. Jelajahi, bandingkan, dan pilih tempat terbaik — setiap saat.',
+        'subtitle'     => 'Naendi adalah aplikasi all-in-one untuk menemukan tempat di Surabaya. Jelajahi, bandingkan, dan pilih tempat terbaik setiap saat.',
         'cta_primary'  => 'Tentang Naendi',
         'cta_secondary'=> 'Kebijakan Privasi',
     ],

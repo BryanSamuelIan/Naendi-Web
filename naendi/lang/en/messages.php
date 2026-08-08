@@ -11,7 +11,7 @@ return [
         'badge'        => 'Available Now on iOS',
         'title_1'      => 'Discover Better Places,',
         'title_accent' => 'Make Better Decisions',
-        'subtitle'     => 'Naendi is your all-in-one place discovery app for Surabaya. Explore, compare, and choose the perfect spot — every time.',
+        'subtitle'     => 'Naendi is your all-in-one place discovery app for Surabaya. Explore, compare, and choose the perfect spot every time.',
         'cta_primary'  => 'About Naendi',
         'cta_secondary'=> 'Privacy Policy',
     ],
