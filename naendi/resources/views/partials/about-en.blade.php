@@ -75,6 +75,6 @@
 
     <div class="contact-card">
         <h3>Naendi Developers</h3>
-        <p><strong>Email:</strong> <a href="mailto:satriyahandha1577@gmail.com">satriyahandha1577@gmail.com</a></p>
+        <p><Email: <a href="mailto:satriyahandha1577@gmail.com">satriyahandha1577@gmail.com</a></p>
     </div>
 </div>

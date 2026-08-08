@@ -72,4 +72,8 @@
     <p>
         Naendi merupakan upaya kami untuk membuat eksplorasi berbagai tempat di <strong>Surabaya</strong> menjadi lebih mudah dengan menggabungkan pencarian tempat, informasi, perbandingan, dan pengambilan keputusan dalam satu aplikasi all-in-one.
     </p>
+    <div class="contact-card">
+        <h3>Developer Naendi</h3>
+        <p>Email: <a href="mailto:satriyahandha1577@gmail.com">satriyahandha1577@gmail.com</a></p>
+    </div>
 </div>
