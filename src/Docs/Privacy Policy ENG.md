@@ -131,7 +131,7 @@ Local application data may remain on your device until it is removed by the App,
 
 ## 10. Children's Privacy
 
-Naendi is intended for users aged **10 and above**.
+Naendi is intended for users aged **13 and above**.
 
 Naendi does not knowingly require or collect personal information from children.
 

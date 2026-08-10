@@ -131,7 +131,7 @@ Data aplikasi lokal dapat tetap berada di perangkat Anda sampai data tersebut di
 
 ## 10. Privasi Anak
 
-Naendi ditujukan untuk pengguna berusia **10 tahun ke atas**.
+Naendi ditujukan untuk pengguna berusia **13 tahun ke atas**.
 
 Naendi tidak secara sengaja meminta atau mengumpulkan informasi pribadi dari anak-anak.
 
