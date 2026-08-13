@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import { Analytics } from "@vercel/analytics/next"
+import type { ReactNode } from "react";
+import { Analytics } from "@vercel/analytics/next";
 import Link from "next/link";
 import "./app.css";
 import { getMessages } from "@/lib/locale";
@@ -25,7 +26,11 @@ const themeInit = `(function () {
   }
 }());`;
 
-export default async function RootLayout({ children }: LayoutProps<"/">) {
+export default async function RootLayout({
+  children,
+}: {
+  children: ReactNode;
+}) {
   const { locale, t } = await getMessages();
 
   return (
@@ -33,6 +38,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
       </head>
+
       <body>
         <SiteNav locale={locale} nav={t.nav} />
 
@@ -89,6 +95,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
 
             <div className="footer-bottom">
               <p className="footer-copy">{t.footer.copyright}</p>
+
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/logo/logo-square-dark.png"
@@ -100,7 +107,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         </footer>
 
         <ScrollEffects />
-        <Analytics/>
+        <Analytics />
       </body>
     </html>
   );
