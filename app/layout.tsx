@@ -100,6 +100,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         </footer>
 
         <ScrollEffects />
+        <Analytics/>
       </body>
     </html>
   );
