@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next"
 import Link from "next/link";
 import "./app.css";
 import { getMessages } from "@/lib/locale";
